@@ -1,0 +1,11 @@
+tensorflow==2.22.0
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+opencv-python
+Pillow==12.1.1
+tensorflow-datasets
+tensorflow-probability
+scikit-learn==1.9.1
+albumentations
+tensorboard
